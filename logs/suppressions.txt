@@ -1,0 +1,12 @@
+# Curated suppressions. A finding is dropped when its matched text or context
+# contains one of these substrings (case-insensitive). One substring per line.
+# Edit freely - delete a line to re-enable that detection. See
+# suppressions.suggested.txt for more candidates surfaced by --learn.
+
+# --- Poiyomi / shader-include comments duplicated across generated .shader variants ---
+0-3 UV0-UV3
+However, we can do better using Lagrange
+This implementation is meant for deferred rendering
+[forcecase] only works when the cases are ordered
+Initializing output variables
+Initialize UV channels
